@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Jarvis AI</string>
+    <string name="nav_hud">HUD</string>
+    <string name="nav_world">World</string>
+    <string name="nav_mobile">Mobile</string>
+    <string name="nav_smarthome">Home</string>
+    <string name="nav_terminal">Core</string>
+    <string name="command_input_hint">Ask Jarvis anything in the world (EN / தமிழ்)…</string>
+    <string name="world_search_hint">Search any country, planet, science, history…</string>
+    <string name="mic_permission_needed">Microphone permission is needed for live voice commands. You can still type commands below.</string>
+</resources>

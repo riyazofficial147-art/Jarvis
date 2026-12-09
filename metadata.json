@@ -1,0 +1,8 @@
+{
+  "name": "Remix Jarvis AI",
+  "description": "Iron Man-inspired bilingual English and Tamil AI voice assistant for mobile control and smart home automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
